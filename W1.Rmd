@@ -518,7 +518,7 @@ Każdą wizualizację podsumować jednym największym błędem dopasowania.
  
 Riseup: https://pad.riseup.net/p/WWD-tmp
 
-Plik: [examples.html](https://htmlpreview.github.io/?https://raw.githubusercontent.com/michbur/WizualizacjaDanych2026-2027Z/main/examples.html).
+Plik: [examples.html](https://htmlpreview.github.io/?https://github.com/michbur/WizualizacjaDanych2026-2027L/blob/main/examples.html).
 
 # Błędy w wizualizacjach 
 
@@ -654,7 +654,7 @@ W podgrupach zaproponować poprawiony wykres wykorzystując gramatykę grafiki. 
  
 Riseup: https://pad.riseup.net/p/WWD-tmp
 
-Plik: [examples.html](https://htmlpreview.github.io/?https://raw.githubusercontent.com/michbur/WizualizacjaDanych2026-2027Z/main/examples.html).
+Plik: [examples.html](https://htmlpreview.github.io/?https://github.com/michbur/WizualizacjaDanych2026-2027L/blob/main/examples.html).
 
 # Narzędzia do wizualizacji
 
