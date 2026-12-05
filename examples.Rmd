@@ -1,7 +1,7 @@
 ---
 title: "Przykłady"
 author: "Michał Burdukiewicz"
-date: "16-05-2026"
+date: "6-12-2026"
 output: html_document
 ---
 
