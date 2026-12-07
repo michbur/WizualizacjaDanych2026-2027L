@@ -49,7 +49,7 @@ Michał Burdukiewicz:
  - Stowarzyszenie Wrocławskich Użytkowników R (stwur.pl),
  - Fundacja Why R? (whyr.pl).
 
-Materiały: https://github.com/michbur/WizualizacjaDanych2026-2027Z
+Materiały: https://github.com/michbur/WizualizacjaDanych2026-2027L
 
 Riseup: https://pad.riseup.net/p/WWD-tmp
 
@@ -881,6 +881,6 @@ Wybór narzędzia do wizualizacji to nie kwestia technologii, ale umiejętności
 
 ## Kontakt
 
-Materiały: https://github.com/michbur/WizualizacjaDanych2026-2027Z
+Materiały: https://github.com/michbur/WizualizacjaDanych2026-2027L
 
 Mail: michalburdukiewicz@gmail.com
